@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Лабораторная работа №1</title>
+    <title>Лабораторные работы по PHP</title>
 </head>
 <body>
-    <h1>Лабораторная работа №1</h1>
+    <h1>Лабораторные работы по PHP</h1>
 
+    <h2>Лабораторная работа №1. Знакомство с PHP</h2>
     <ul>
         <li><a href="lab1/phpinfo.php">Информация о PHP</a></li>
         <li><a href="lab1/vars.php">Переменные и типы</a></li>
@@ -16,6 +17,18 @@
         <li><a href="lab1/match.php">Конструкция match</a></li>
         <li><a href="lab1/array.php">Массивы</a></li>
         <li><a href="lab1/constant.php">Константы</a></li>
+    </ul>
+
+    <h2>Лабораторная работа №2. Циклы и пользовательские функции</h2>
+    <ul>
+        <li><a href="lab2/for.php">Цикл for</a></li>
+        <li><a href="lab2/while.php">Цикл while</a></li>
+        <li><a href="lab2/table.php">Таблица умножения</a></li>
+        <li><a href="lab2/menu.php">Меню с использованием foreach</a></li>
+        <li><a href="lab2/functions.php">Анонимная функция swap</a></li>
+        <li><a href="lab2/map.php">Функция map</a></li>
+        <li><a href="lab2/gettable.php">Функция getTable</a></li>
+        <li><a href="lab2/getmenu.php">Функция getMenu</a></li>
     </ul>
 </body>
 </html>
