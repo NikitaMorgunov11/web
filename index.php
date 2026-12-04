@@ -30,5 +30,20 @@
         <li><a href="lab2/gettable.php">Функция getTable</a></li>
         <li><a href="lab2/getmenu.php">Функция getMenu</a></li>
     </ul>
+
+    <h2>Лабораторная работа №3. Встроенные функции</h2>
+    <ul>
+        <li><a href="lab3/strings.php">Работа со строками</a></li>
+        <li><a href="lab3/date.php">Работа с датой и временем</a></li>
+        <li><a href="lab3/constants.php">Предопределённые константы</a></li>
+        <li><a href="lab3/functions.php">Загруженные модули и функции</a></li>
+        <li><a href="lab3/site/index.php">Макет сайта</a></li>
+    </ul>
+
+    <h2>Лабораторная работа №4. Обработка форм</h2>
+    <ul>
+        <li><a href="lab4/site/index.php">Сайт с обработкой GET и POST</a></li>
+        <li><a href="lab4/calculator.php">Онлайн-калькулятор</a></li>
+    </ul>
 </body>
 </html>
