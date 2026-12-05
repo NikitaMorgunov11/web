@@ -53,5 +53,11 @@
         <li><a href="lab5/upload/index.php">Галерея изображений</a></li>
         <li><a href="lab5/site/index.php">Сайт с формой обратной связи</a></li>
     </ul>
+
+    <h2>Лабораторная работа №6. Работа с протоколом HTTP: cookie, заголовки ответа сервера. Сессии</h2>
+    <ul>
+        <li><a href="lab6/cookie.php">Использование Cookie</a></li>
+        <li><a href="lab6/session/page1.php">Использование сессий</a></li>
+    </ul>
 </body>
 </html>
