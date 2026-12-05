@@ -34,20 +34,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
     }
 }
-?>
 
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Калькулятор</title>
-</head>
-<body>
-
-<h1>Калькулятор</h1>
-
-<?php
 if ($error !== null) {
     echo '<p>' . htmlspecialchars($error) . '</p>';
 } elseif ($result !== null) {
@@ -55,7 +42,7 @@ if ($error !== null) {
 }
 ?>
 
-<form action="<?= htmlspecialchars($_SERVER['PHP_SELF']) ?>" method="post">
+<form action="<?= htmlspecialchars($_SERVER['REQUEST_URI']) ?>" method="post">
 
     <p><label for="num1">Число 1</label><br>
     <input type="text" name="num1" id="num1" required></p>
@@ -74,6 +61,3 @@ if ($error !== null) {
     <button type="submit">Считать!</button>
 
 </form>
-
-</body>
-</html>
