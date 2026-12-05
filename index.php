@@ -65,5 +65,11 @@
         <li><a href="lab7/users.php">Классы User и SuperUser</a></li>
         <li><a href="lab7/classes.puml">Диаграмма классов</a></li>
     </ul>
+
+    <h2>Лабораторная работа №8. Гостевая книга с хранением данных на сервере MySQL</h2>
+    <ul>
+        <li><a href="lab8/gbook.php">Гостевая книга MySQL</a></li>
+    </ul>
+
 </body>
 </html>
