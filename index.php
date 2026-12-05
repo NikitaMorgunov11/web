@@ -59,5 +59,11 @@
         <li><a href="lab6/cookie.php">Использование Cookie</a></li>
         <li><a href="lab6/session/page1.php">Использование сессий</a></li>
     </ul>
+
+    <h2>Лабораторная работа №7. Объектно-ориентированное программирование</h2>
+    <ul>
+        <li><a href="lab7/users.php">Классы User и SuperUser</a></li>
+        <li><a href="lab7/classes.puml">Диаграмма классов</a></li>
+    </ul>
 </body>
 </html>
