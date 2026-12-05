@@ -45,5 +45,13 @@
         <li><a href="lab4/site/index.php">Сайт с обработкой GET и POST</a></li>
         <li><a href="lab4/calculator.php">Онлайн-калькулятор</a></li>
     </ul>
+
+    <h2>Лабораторная работа №5. Работа с файлами. Загрузка файлов на сервер</h2>
+    <ul>
+        <li><a href="lab5/file.php">Гостевая книга</a></li>
+        <li><a href="lab5/upload.php">Загрузка файлов на сервер</a></li>
+        <li><a href="lab5/upload/index.php">Галерея изображений</a></li>
+        <li><a href="lab5/site/index.php">Сайт с формой обратной связи</a></li>
+    </ul>
 </body>
 </html>
